@@ -7,52 +7,7 @@ import re
 
 
 
-# def print_lyrics():
-#     lines = [
-#         ("\nIt might not be", 0.08, False),
-#         ("The right time",0.08, False),
-#          ("I might not be",0.08, False),
-#         ("The right one",0.08, False),
-#         ("But there's something about us I want to say", 0.07, False),
-#         ("'Cause there's something between us anyway", 0.07, False),
-#         ("that I've made up my mind", 0.08, False),
-#         ("I hope you feel what I felt", 0.11, False),
-#         ("when you shattered my soul", 0.08, False),
-#         ("'Cause you were cruel and I'm a fool", 0.08, False),
-#         ("So, please let me go", 0.08, True),
-
-#         ("But I love you so", 0.13, False),
-#         ("please let me go", 0.13, True),
-#         ("I love you so ", 0.13, False),
-#         ("please let me go", 0.13, True),
-#         ("I love you so ", 0.13, False),
-#         ("please let me go", 0.13, True),
-#         ("I love you so ", 0.13, False)
-#     ]
-
-#     delays = [0.8, 0.8, 0.85, 0.9, 0.8, 10, 0.5, 2.7, 
-#               1, 0.8, 1, 0.8, 1.1, 0.8, 5]
-
-#     for i, (line, char_delay, is_colored) in enumerate(lines):
-#         if is_colored:
-#             print("\033[91m", end='')  
-
-#         for char in line:
-#             print(char, end='')
-#             sys.stdout.flush()
-#             sleep(char_delay)
-
-#         if is_colored:
-#             print("\033[0m", end='')  
-
-#         time.sleep(delays[i])
-#         print('')
-
-# print_lyrics()
-
-
-
-# automated
+# preparing the files
 nama_file_lagu = "mp3_files/CYBERPUNK 2077 SOUNDTRACK - I REALLY WANT TO STAY AT YOUR HOUSE by Rosa Walton & Hallie Coggins.mp3"
 nama_file_lrc = "lrc_files/I Really Want to Stay at Your House.lrc"
 
@@ -86,7 +41,7 @@ if __name__ == "__main__":
         print("neieien")
         exit()
     
-    offset = -0.15 # Mari kita mulai dari nol untuk tes ini
+    offset = -0.15
     
     pygame.init()
     pygame.mixer.init()
