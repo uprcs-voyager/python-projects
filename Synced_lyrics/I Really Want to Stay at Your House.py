@@ -8,8 +8,8 @@ import re
 
 
 # preparing the files
-nama_file_lagu = "mp3_files/CYBERPUNK 2077 SOUNDTRACK - I REALLY WANT TO STAY AT YOUR HOUSE by Rosa Walton & Hallie Coggins.mp3"
-nama_file_lrc = "lrc_files/I Really Want to Stay at Your House.lrc"
+nama_file_lagu = "Synced_lyrics\mp3_files\CYBERPUNK 2077 SOUNDTRACK - I REALLY WANT TO STAY AT YOUR HOUSE by Rosa Walton & Hallie Coggins.mp3"
+nama_file_lrc = "Synced_lyrics\lrc_files\I Really Want to Stay at Your House.lrc"
 
 #parsing file 
 def parse_lrc(file_path) : 
@@ -62,11 +62,11 @@ if __name__ == "__main__":
         if lyrics_index < len(timed_lyrics):
             target_time = timed_lyrics[lyrics_index][0] + offset
             
-            # DEBUG: Cetak waktu lagu dan waktu target lirik berikutnya secara real-time
-            print(f"achieved: {current_time:.2f}s  |  Target : {target_time:.2f}s", end='\r')
+            # DEBUG: print the current time of the song and the target time in real time
+            print(f"achieved: {current_time:.2f}s  |  Target : {target_time:.2f}s", end='\r') # make this line a comment to only show the lyrics
             
             if current_time >= target_time:
-                # Cetak lirik di baris baru, beri spasi agar menimpa baris timer
+                # printing the lyrics in new line and adding spaces to override the timer line
                 print(f"\n\n{timed_lyrics[lyrics_index][1]}")
                 lyrics_index += 1
         
@@ -74,6 +74,7 @@ if __name__ == "__main__":
 
     print("\nfarewell")
     pygame.quit()
+    
 #  more updates to come...
     
                     
